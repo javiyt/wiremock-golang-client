@@ -3,7 +3,7 @@ pull_request_rules:
   - name: Automatic merge for javiyt's PRs after CI passes
     conditions:
       - "author=javiyt"
-      - "status-success=*"
+      - "check-success=*"
       - "base=main"
       - "-conflict"
       - "-draft"
