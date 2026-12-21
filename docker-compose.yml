@@ -1,6 +1,6 @@
 services:
   wiremock:
-    image: wiremock/wiremock:3.13.2-alpine
+    image: wiremock/wiremock:3.13.3-1-alpine
     ports:
       - "8080:8080"
     volumes:
